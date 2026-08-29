@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Brews - Your Daily Escape</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#6e614d",
+                        "surface-variant": "#e5e2dd",
+                        "primary-container": "#4b3832",
+                        "error": "#ba1a1a",
+                        "secondary": "#695c49",
+                        "on-tertiary-fixed-variant": "#3f4b2c",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#fadcd3",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#271813",
+                        "surface-container": "#f0ede9",
+                        "primary": "#33231d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#817471",
+                        "tertiary-container": "#344022",
+                        "on-surface-variant": "#4f4441",
+                        "primary-fixed-dim": "#ddc0b8",
+                        "tertiary-fixed": "#dae8be",
+                        "outline-variant": "#d3c3bf",
+                        "surface-tint": "#6f5a53",
+                        "tertiary": "#1f2a0e",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#514533",
+                        "tertiary-fixed-dim": "#becca3",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-primary-container": "#bca199",
+                        "secondary-container": "#efddc5",
+                        "on-tertiary-fixed": "#141f05",
+                        "on-secondary-fixed": "#231a0b",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#56423c",
+                        "on-surface": "#1c1c19",
+                        "secondary-fixed": "#f2e0c8",
+                        "surface-container-low": "#f6f3ee",
+                        "inverse-surface": "#31302d",
+                        "secondary-fixed-dim": "#d5c4ad",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#9eac85",
+                        "surface-bright": "#fcf9f4",
+                        "surface": "#fcf9f4",
+                        "surface-dim": "#dcdad5",
+                        "surface-container-high": "#ebe8e3",
+                        "inverse-primary": "#ddc0b8",
+                        "background": "#fcf9f4",
+                        "on-background": "#1c1c19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin_desktop": "40px",
+                        "base_unit": "8px",
+                        "margin_mobile": "16px",
+                        "container_max_width": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "caption": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ambient-shadow { box-shadow: 0 10px 30px rgba(75, 56, 50, 0.08); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-x-hidden pt-20">
+<!-- TopNavBar (From JSON) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container_max_width mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+                Artisan Brews
+            </div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex space-x-8 items-center font-label-md text-label-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#story">Our Story</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#menu">Menu</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#atmosphere">Atmosphere</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#location">Location</a>
+<button class="bg-primary text-on-primary px-6 py-3 rounded hover:opacity-80 transition-opacity duration-300 active:scale-95 transition-transform duration-200">
+                    Order Now
+                </button>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<div class="md:hidden text-primary">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-[819px] min-h-[600px] flex items-center justify-center">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A close-up, highly detailed photograph of a steaming latte in a rustic, textured ceramic mug. The latte art is perfectly poured, sitting on a weathered wooden cafe table. Soft, warm morning sunlight filters through a nearby window, casting gentle shadows. The mood is cozy, inviting, and tranquil, with rich earthy brown tones, warm creams, and subtle background blur emphasizing the drink." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCX1moScHA17SY6dfWgMMufB-nrDLAWvXXuyjdvJxq5FLg5196f35D4ZTSZUaHcMHZJwtUs1_hEPtPBs0EG038XGPtY0LfEsS12dwPy6PLMOSAw0aeo4Kde_2iHAb4AF-NWpxGBvG9Bs2tw-z0h-P88cm4TA3m57XYqjFUxqcwKoEeAz3m_XtzGlHKFRMBvbtG2unL8jEY0BenXlV-BZAbzzVQ6zeLW6ih_nVUtV1Q-yoLuLMLq0HD"/>
+<div class="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 max-w-container_max_width mx-auto px-gutter text-center flex flex-col items-center">
+<h1 class="font-headline-xl text-headline-xl text-surface-container-lowest mb-6 drop-shadow-lg md:text-5xl lg:text-6xl max-w-3xl">
+                Your Daily Escape.
+            </h1>
+<p class="font-body-lg text-body-lg text-surface-container-highest mb-10 max-w-xl opacity-90">
+                Freshly roasted beans, artisanal pastries, and a space to breathe in the heart of the city.
+            </p>
+<a class="inline-flex items-center justify-center bg-secondary text-on-secondary px-8 py-4 rounded-lg font-label-md text-label-md hover:opacity-80 transition-opacity ambient-shadow group" href="#menu">
+                Explore Menu
+                <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 px-gutter bg-surface-container-low" id="story">
+<div class="max-w-container_max_width mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-square md:aspect-[4/5] rounded-xl overflow-hidden ambient-shadow relative z-10">
+<img class="w-full h-full object-cover" data-alt="A beautifully lit photograph of a cozy cafe interior. Sunbeams illuminate comfortable seating areas with soft cushions, wooden tables, and lush green potted plants. The atmosphere is warm, inviting, and slightly rustic, with cream-colored walls and rich brown wooden accents. A barista can be seen subtly in the soft-focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_cx8pRMdi3FurTHXKtrB-iqEf_VKuKG_X6enmbMt_M6O_bjWOvrf3b2TUHy51Yr2Q-qxKi8Wy8B-MPlrwGC3h77iPte-DXKcjczbxP31OlW8nXpgjxkH3jctIH0uuM9fGDIELzcJiNwfXdA-p7yXhyD4ARzfrKtIhOFlJgGjuay1pSeIqxoBzxls6lgeyd3GTZ5BY3OYC93bu7_BjgLCf4OM1YrErBtkQ4HJ3hGIecsgyx8s2x0gL"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-6 -right-6 w-48 h-48 bg-secondary-container rounded-full z-0 opacity-50 blur-2xl"></div>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<div class="inline-block px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full font-caption text-caption uppercase tracking-wider mb-2">Our Roots</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Crafted with Care, Served with Passion.</h2>
+<p class="text-on-surface-variant font-body-lg text-body-lg">
+                    Artisan Brews began with a simple belief: coffee is more than just a drink; it's an experience. We source our beans ethically from small-batch farmers, roasting them in-house to bring out their unique, nuanced flavors.
+                </p>
+<p class="text-on-surface-variant">
+                    But we're not just about coffee. We're about creating a sanctuary—a place where you can pause, connect with a friend, or simply lose yourself in a good book surrounded by the aroma of fresh pastries and roasted beans.
+                </p>
+<div class="pt-4">
+<button class="text-secondary font-label-md text-label-md border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-colors inline-flex items-center">
+                        Read Full Story
+                        <span class="material-symbols-outlined ml-1 text-sm">trending_flat</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Preview Section (Bento Grid) -->
+<section class="py-24 px-gutter bg-background" id="menu">
+<div class="max-w-container_max_width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Taste the Craft</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">A curated selection of our most beloved offerings, made fresh daily.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Signature Coffee (Large) -->
+<div class="md:col-span-8 md:row-span-2 relative rounded-xl overflow-hidden group ambient-shadow bg-surface-container">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A top-down view of a barista delicately pouring latte art into a dark ceramic cup. Surrounding the cup on the rustic wooden counter are scattered roasted coffee beans, a vintage portafilter, and a small sprig of fresh sage. High-end, warm, moody lighting emphasizes the rich browns and creamy textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Hk74e65-SY0sqCHRZA1I-4ccnXwR5cKVkJ0tEkHW2U1SA9M007KAozuhvJiAf_5u_RAW4yQMnIsJ3WclwtS96Kcx0kr-P5HDhzkAoBxjF5nI7fkumi0UjIiCPhAaT4VwapAv7I_LxKcQ6wNr5H7m4RY6f2XNmTIZnIRwCcvohn8BP9-f0pnKeuUk1BNGuMz3KALx86W0rlCZDzzWWlZuZj0Hk-xYIRirFD91zZiqmcBt_ZjlOeFl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-surface-container-lowest w-full">
+<span class="inline-block px-3 py-1 bg-tertiary/80 text-on-tertiary rounded backdrop-blur-sm font-caption text-caption mb-3">House Favorite</span>
+<h3 class="font-headline-md text-headline-md mb-2">Signature Espresso Blends</h3>
+<p class="opacity-90 max-w-md font-body-md text-body-md mb-4 hidden md:block">Rich, complex profiles with notes of dark chocolate, toasted almond, and a hint of dark cherry.</p>
+<a class="inline-flex items-center text-sm font-semibold hover:underline" href="#">View Coffee Menu <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+</div>
+<!-- Fresh Pastries (Small) -->
+<div class="md:col-span-4 relative rounded-xl overflow-hidden group ambient-shadow bg-secondary-container">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105" data-alt="A close-up of freshly baked, flaky croissants and rustic artisan bread on a cooling rack. The golden crusts are highlighted by soft, warm bakery light. A light dusting of powdered sugar is visible on a nearby pastry. The aesthetic is appetizing, warm, and comforting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn7uKQmpXd4x0-f4xszR8OAPW9_VsrIwuyIsuj7dHIL59aR9NmYTGAyALEQSqImd9ipxHcQH2DaTXCgMIOB6T_K1mKskui7qeOh29VSEUs-bjGuDWdfxENp-Ye6Hjb5TO3DJQ0CNQ6vfDarR7yAKHIwmDYGvTpZ02NkbGo6ezRvH6f6xmhYHGkCDL9nh7hK0lviz980MjEJpxZChDkVtRZeBHJu4j9FAl7rkAV31c4WvpEELdpG4u9"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute bottom-0 left-0 p-6 text-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md mb-1 drop-shadow-md">Artisanal Pastries</h3>
+<p class="text-sm opacity-90 drop-shadow">Baked fresh every morning.</p>
+</div>
+</div>
+<!-- Seasonal Brunch (Small) -->
+<div class="md:col-span-4 relative rounded-xl overflow-hidden group ambient-shadow bg-tertiary-container">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105" data-alt="A beautifully plated seasonal brunch dish featuring avocado toast on thick rustic sourdough, topped with microgreens, a perfectly poached egg, and a sprinkle of red pepper flakes. Served on a matte ceramic plate against a textured neutral background. Bright, natural daylight style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDU2nyryIKzuYo4G74_Ur1mBPQ8muYY4x_xxnawWIppp0jEyOgFpKdb6qjs-2cqdUe8ivVUpid1VpdEZZkKaZJp7GLHB08GM0SP1jH_A96U1r5f1cWEvkKCAmyRoKfnoZLzR9emwdkGBb39I1Q_31tnyADVr3NyoauVI3GxkPNWkyRuA37S3UGUUJHO_NEpXXqyXg7q86bqLfp2TN2-qTDZQugSQW7c8oVO86ch4ZJ8T5MMyoD84lq"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute bottom-0 left-0 p-6 text-surface-container-lowest">
+<span class="inline-block px-2 py-1 bg-tertiary text-on-tertiary rounded text-xs mb-2">New</span>
+<h3 class="font-headline-md text-headline-md mb-1 drop-shadow-md">Seasonal Brunch</h3>
+<p class="text-sm opacity-90 drop-shadow">Locally sourced ingredients.</p>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-outline text-surface-container-lowest px-8 py-3 rounded hover:bg-primary transition-colors duration-300">
+                    View Full Menu
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer (From JSON) -->
+<footer class="w-full py-margin_desktop bg-surface-container-highest dark:bg-surface-container-low text-primary dark:text-primary-fixed">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container_max_width mx-auto gap-8">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">
+                Artisan Brews
+            </div>
+<div class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Careers</a>
+</div>
+<div class="font-caption text-caption text-on-surface-variant">
+                © 2024 Artisan Brews. Crafted for comfort.
+            </div>
+</div>
+</footer>
+</body></html>
